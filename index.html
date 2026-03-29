@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Abhinav's Store</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="banner">
+    <h1>🛒 Abhinav's E‑Commerce Store</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="cart.html">Cart</a>
+      <a href="checkout.html">Checkout</a>
+    </nav>
+    <input type="text" id="search" placeholder="Search products..." onkeyup="searchProducts()">
+    <select id="category" onchange="filterCategory()">
+      <option value="all">All Categories</option>
+      <option value="electronics">Electronics</option>
+      <option value="clothing">Clothing</option>
+      <option value="books">Books</option>
+    </select>
+    <select id="price" onchange="filterPrice()">
+      <option value="all">All Prices</option>
+      <option value="100">Under $100</option>
+      <option value="500">Under $500</option>
+      <option value="1000">Under $1000</option>
+    </select>
+  </header>
+
+  <main>
+    <h2>Products</h2>
+    <div class="product-grid" id="product-grid">
+      <div class="product-card" data-category="electronics" data-price="800">
+        <img src="laptop.jpg" alt="Laptop">
+        <h3>Laptop</h3>
+        <p>$800</p>
+        <button onclick="addToCart('Laptop', 800)">Add to Cart</button>
+      </div>
+      <div class="product-card" data-category="electronics" data-price="500">
+        <img src="phone.jpg" alt="Phone">
+        <h3>Smartphone</h3>
+        <p>$500</p>
+        <button onclick="addToCart('Smartphone', 500)">Add to Cart</button>
+      </div>
+      <div class="product-card" data-category="electronics" data-price="100">
+        <img src="headphones.jpg" alt="Headphones">
+        <h3>Headphones</h3>
+        <p>$100</p>
+        <button onclick="addToCart('Headphones', 100)">Add to Cart</button>
+      </div>
+      <div class="product-card" data-category="clothing" data-price="50">
+        <img src="shirt.jpg" alt="Shirt">
+        <h3>T‑Shirt</h3>
+        <p>$50</p>
+        <button onclick="addToCart('T‑Shirt', 50)">Add to Cart</button>
+      </div>
+      <div class="product-card" data-category="books" data-price="20">
+        <img src="book.jpg" alt="Book">
+        <h3>Programming Book</h3>
+        <p>$20</p>
+        <button onclick="addToCart('Programming Book', 20)">Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Abhinav's Store</p>
+  </footer>
+</body>
+</html>
